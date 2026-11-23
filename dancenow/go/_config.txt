@@ -9,5 +9,5 @@
 # 予約注文 → 本公開でも App の URL(id)は変わらないので、QR も印刷物もそのままでよい。
 # この値は秘密ではない(App Store のリンクに誰でも見える形で入るもの)。
 
-APP_ID=
-PROVIDER_TOKEN=
+APP_ID=6810975483
+PROVIDER_TOKEN=129433749
