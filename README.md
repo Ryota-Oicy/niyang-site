@@ -38,10 +38,16 @@ GitHub Pages で配信している静的サイト(ビルドなし・JS なし・
 
 `scripts/build-go-links.py` の `ROUTES` と `scripts/make-go-qr.swift` の `routes` に足し、両方を実行する。
 
-## OGP 画像(assets/og-image.png)
+## OGP 画像(assets/og-image.png と assets/og-dancenow.png)
 
-全ページの `og:image` / `twitter:image` が指している 1200×630 の画像(いまはプレースホルダー)。
-差し替えは同じ名前・同じ大きさの画像で上書きするか、`swift scripts/make-og-image.swift` で作り直す。
+どちらも 1200×630。`og:image` / `twitter:image` が指している。
+
+- `assets/og-image.png`: トップページと 404 が使う。`swift scripts/make-og-image.swift` で作り直せる。
+- `assets/og-dancenow.png`: `/dancenow/` 以下の全ページ(製品ページ・ガイド・サポート・プライバシー・`go/` の6本)が使う。
+  `og-image.png` の右側に、App Store のスクリーンショット2枚(再生・書き出し)の端末部分を重ねたもの(2026-11-23)。
+  `go/` のページは `scripts/build-go-links.py` が書き出すので、画像の名前を変える時はスクリプトも直す。
+
+差し替えは同じ名前・同じ大きさの画像で上書きする。
 LINE・X・Instagram はプレビューをキャッシュするので、すぐには反映されないことがある。
 
 ## ガイド記事(/dancenow/guide/)— いまは下書き

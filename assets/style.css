@@ -155,3 +155,6 @@ footer a { color: var(--muted); }
 .press .shots { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(90px, 1fr)); margin-top: 6px; }
 /* 1列に積んだ時に枠が画面いっぱいの縦長にならないよう、幅に上限を付ける。 */
 .steps .shot { width: min(100%, 220px); margin: 0 auto; }
+/* 本物のスクリーンショット。枠(.shot)と同じ場所に置く。 */
+.shot-img { display: block; width: 100%; height: auto; border-radius: 14px; }
+.steps .shot-img { width: min(100%, 220px); margin: 0 auto; }
